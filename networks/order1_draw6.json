@@ -1,0 +1,287 @@
+{
+  "order": 1,
+  "seed": 6,
+  "threads": 16,
+  "params": {
+    "order": 1,
+    "seed_rule": "v1",
+    "sim": {
+      "resolution_ms": 0.1,
+      "input_hold_ms": 1.0,
+      "t_ref_ms": 1.0,
+      "noise_dt_ms": 1.0,
+      "threads": 16
+    },
+    "bands": "src/configs/bands.yaml",
+    "groups": {
+      "defaults": {
+        "mt": 0.6,
+        "sigma": 0.2,
+        "dc": 0.0,
+        "n": 32,
+        "bspread": 0.2,
+        "mism": 0.2,
+        "gspread": 3
+      },
+      "5": {
+        "f": 5.0,
+        "seed": 20,
+        "mt": 1.0
+      },
+      "20": {
+        "f": 20.0,
+        "seed": 10
+      },
+      "80": {
+        "f": 80.0,
+        "seed": 0
+      }
+    },
+    "allpass": {
+      "f": 500,
+      "n": 10,
+      "seed": 30,
+      "gspread": 1
+    },
+    "det": {
+      "k": 2.0,
+      "n": 10,
+      "bspread": 0.2,
+      "sigma": 0.2,
+      "syn_tau_ms": 1.0,
+      "n_ref": 16
+    },
+    "calibration": {
+      "fit_f": true,
+      "f_grid": [
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.15,
+        1.3,
+        1.5,
+        1.75,
+        2.0
+      ],
+      "cutoff_rule": "half",
+      "w_exc_grid": [
+        0.03,
+        0.06,
+        0.12,
+        0.25,
+        0.5,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "w_inh_grid": [
+        0.03,
+        0.042,
+        0.06,
+        0.085,
+        0.12,
+        0.17,
+        0.25,
+        0.35,
+        0.5,
+        0.71,
+        1,
+        1.41,
+        2,
+        2.83,
+        4,
+        5.66,
+        8,
+        11.3,
+        16,
+        22.6,
+        32,
+        64,
+        90.5,
+        128
+      ],
+      "families": {
+        "tones": 1.0,
+        "mix": 1.0,
+        "noise": 1.0,
+        "ecgsyn": 1.0,
+        "emgsyn": 1.0,
+        "eegsyn": 1.0
+      },
+      "windows": {
+        "mix": 500,
+        "noise": 150,
+        "ecgsyn": 300,
+        "emgsyn": 300,
+        "eegsyn": 300
+      },
+      "leak_family": "tones",
+      "leak_max": 0.2,
+      "leak_oct": 1.5,
+      "rate_max": 400.0,
+      "chunk": 300
+    },
+    "evaluation": {
+      "families": {
+        "tones": 1.0,
+        "mix": 1.0,
+        "noise": 1.0,
+        "ecgsyn": 1.0,
+        "emgsyn": 1.0,
+        "eegsyn": 1.0
+      },
+      "windows": {
+        "mix": 600,
+        "noise": 200,
+        "ecgsyn": 400,
+        "emgsyn": 400,
+        "eegsyn": 400
+      }
+    }
+  },
+  "params_source": "src/order1/params.yaml",
+  "groups": {
+    "5": {
+      "mt": 1.0,
+      "sigma": 0.2,
+      "dc": 0.0,
+      "n": 32,
+      "bspread": 0.2,
+      "mism": 0.2,
+      "gspread": 3,
+      "f": 2.705128657432591,
+      "seed": 60020,
+      "layers": 1,
+      "relay": {
+        "bspread": 0.2,
+        "mism": 0.2,
+        "gspread": 3,
+        "dc": 0.0,
+        "n": 32
+      }
+    },
+    "20": {
+      "mt": 0.6,
+      "sigma": 0.2,
+      "dc": 0.0,
+      "n": 32,
+      "bspread": 0.2,
+      "mism": 0.2,
+      "gspread": 3,
+      "f": 16.859747869013326,
+      "seed": 60010,
+      "layers": 1,
+      "relay": {
+        "bspread": 0.2,
+        "mism": 0.2,
+        "gspread": 3,
+        "dc": 0.0,
+        "n": 32
+      }
+    },
+    "80": {
+      "mt": 0.6,
+      "sigma": 0.2,
+      "dc": 0.0,
+      "n": 32,
+      "bspread": 0.2,
+      "mism": 0.2,
+      "gspread": 3,
+      "f": 70.01058275730092,
+      "seed": 60000,
+      "layers": 1,
+      "relay": {
+        "bspread": 0.2,
+        "mism": 0.2,
+        "gspread": 3,
+        "dc": 0.0,
+        "n": 32
+      }
+    }
+  },
+  "relays": {
+    "5": [],
+    "20": [],
+    "80": []
+  },
+  "groups_ap": {
+    "AP": {
+      "mt": 0.6,
+      "sigma": 0.2,
+      "dc": 0.0,
+      "n": 10,
+      "bspread": 0.2,
+      "mism": 0.2,
+      "gspread": 1,
+      "f": 500,
+      "seed": 60030,
+      "layers": 1
+    }
+  },
+  "bands": [
+    {
+      "name": "band_0",
+      "kind": "lowpass",
+      "f_lo": 0.0,
+      "f_hi": 5.0,
+      "read": "5",
+      "decode_a": 0.01376145415503949,
+      "decode_b": -0.00656729950891724
+    },
+    {
+      "name": "band_1",
+      "kind": "bandpass",
+      "f_lo": 5.0,
+      "f_hi": 20.0,
+      "exc": "20",
+      "inh": "5",
+      "w_exc": 4.0,
+      "w_inh": 8.0,
+      "tau_det": 400.0,
+      "decode_a": 0.005991241009691553,
+      "decode_b": 0.034916423748994785
+    },
+    {
+      "name": "band_2",
+      "kind": "bandpass",
+      "f_lo": 20.0,
+      "f_hi": 80.0,
+      "exc": "80",
+      "inh": "20",
+      "w_exc": 0.25,
+      "w_inh": 1.0,
+      "tau_det": 100.0,
+      "decode_a": 0.008668244262070662,
+      "decode_b": 0.002923411012671462
+    },
+    {
+      "name": "band_3",
+      "kind": "highpass",
+      "f_lo": 80.0,
+      "f_hi": 500.0,
+      "exc": "AP",
+      "inh": "80",
+      "w_exc": 64.0,
+      "w_inh": 128.0,
+      "tau_det": 25.0,
+      "decode_a": 0.0004055189088875846,
+      "decode_b": -0.022185689818444876
+    }
+  ],
+  "calibration_windows": {
+    "tones": 98,
+    "mix": 500,
+    "noise": 150,
+    "ecgsyn": 300,
+    "emgsyn": 300,
+    "eegsyn": 300
+  },
+  "minutes": 46.98080658912659
+}

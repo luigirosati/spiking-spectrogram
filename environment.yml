@@ -1,0 +1,14 @@
+# The software environment (conda-forge).
+#   conda env create -f environment.yml && conda activate spiking-spectrogram
+name: spiking-spectrogram
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.14
+  - nest-simulator=3.10
+  - numpy=2.4
+  - scipy=1.17
+  - matplotlib=3.10
+  - pyyaml=6.0
+  - wfdb            # optional: only to read WFDB records (.hea / .dat)
